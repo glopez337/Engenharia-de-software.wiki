@@ -1,0 +1,1 @@
+Justificativa do tópico escolhido: Pois no Brasil tem grande espaço para melhora na área da saúde.
