@@ -1,1 +1,0 @@
-Gerente de Projetos: **Juan**
