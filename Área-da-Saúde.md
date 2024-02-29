@@ -1,10 +1,11 @@
 ## Área de domínio - Contexto
 Área de domínio do projeto: Saúde <br><br>
 
-No Brasil tem grande espaço para melhora na área da saúde.
-
+No Brasil há grande espaço para melhora na área da saúde. A atuação em demandas nesse ramo é essencial para garantir acesso igualitário a serviços médicos, prevenção de doenças e promoção da saúde pública. Isso envolve investimentos em programas de prevenção, campanhas de vacinação, pesquisa médica. Além disso, é fundamental fortalecer o SUS para garantir atendimento de qualidade a todos os cidadãos.
 <br><br>
 ## Pesquisa de reúso
 
-Pesquisa de reuso: apresente o estudo de produtos de software, que já estão disponíveis no mercado e que poderiam ser usados como referência para o desenvolvimento do seu produto de software.
 
+Nos inspiramos no sistema 
+[dr.consulta ](https://drconsulta.com/parceiros/cartao-drconsulta?gad_source=1&gclid=CjwKCAiA0PuuBhBsEiwAS7fsNZdAmyBgAvd3_-lkJ402U4H114GOmk4_PzoMC1Me7AMBVsxPL3lXuhoCmqQQAvD_BwE)<br>
+Para mais detalhes, sobre sua metodologia e princípios: [dr.consulta - Quem Somos](https://drconsulta.com/quem-somos)
