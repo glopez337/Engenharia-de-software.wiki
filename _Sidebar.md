@@ -2,7 +2,8 @@
 
 ## Visão Geral
 💉 [**Home**](https://github.com/glopez337/Engenharia-de-software/wiki)<br>
-💉 [**Domínio da Saúde**](https://github.com/glopez337/Engenharia-de-software/wiki/%C3%81rea-da-Sa%C3%BAde)
+💉 [**Domínio da Saúde**](https://github.com/glopez337/Engenharia-de-software/wiki/%C3%81rea-da-Sa%C3%BAde)<br>
+👨‍⚕️ [**Quem Somos**](https://github.com/glopez337/Engenharia-de-software/wiki/Integrantes)
 ***
 
 ## Análise de Projeto
