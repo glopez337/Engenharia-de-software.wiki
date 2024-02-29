@@ -14,4 +14,23 @@
 * Parceiros Comerciais (Convênio, clínica)
 
 ## RISCOS
-*
+
+<table>
+<tr>
+<th>Risco</th>
+<th>Gatilho</th>
+</tr>
+<tr>
+<td>Falha em privacidade e segurança da informação</td>
+<td>Vazamento de dados, incoerência em prescrição médica</td>
+</tr>
+<tr>
+<td>Problemas de comunicação entre sistemas</td>
+<td>Falha nas integrações entre componentes</td>
+</tr>
+<tr>
+<td>Mudança de escopo</td>
+<td>Necessidade de novas funcionalidades no projeto</td>
+</tr>
+
+</table>
