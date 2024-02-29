@@ -9,3 +9,12 @@ No Brasil há grande espaço para melhora na área da saúde. A atuação em dem
 Nos inspiramos no sistema 
 [dr.consulta ](https://drconsulta.com/parceiros/cartao-drconsulta?gad_source=1&gclid=CjwKCAiA0PuuBhBsEiwAS7fsNZdAmyBgAvd3_-lkJ402U4H114GOmk4_PzoMC1Me7AMBVsxPL3lXuhoCmqQQAvD_BwE)<br>
 Para mais detalhes, sobre sua metodologia e princípios: [dr.consulta - Quem Somos](https://drconsulta.com/quem-somos)
+
+### Nível de Componentes<br>
+* Bancos de Dados de Convênios/Parceiros: acesso à receitas e prescrições médicas
+* Integração com Serviços Externos: integração com as informações de agendamento do cliente.
+* Integração com o sistema EHR (Electronic Health Records), para obtenção de registros digitais de um paciente, como histórico médico, consultas e resultados.
+
+
+### Nível de Bibliotecas (baseado no [dr.consulta](https://drconsulta.com/parceiros/cartao-drconsulta?gad_source=1&gclid=CjwKCAiA0PuuBhBsEiwAS7fsNZdAmyBgAvd3_-lkJ402U4H114GOmk4_PzoMC1Me7AMBVsxPL3lXuhoCmqQQAvD_BwE))<br>
+* Web/Mobile: Usaremos Java, por conta do tratamento em backend, e JS para as interfaces front-end.
