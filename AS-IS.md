@@ -2,4 +2,4 @@
 
 # Gestão de medicamentos - Compra, lembrete
 
-# Agendamento de consultas médicas;
+# Acompanhamento de histórico de vacinação
