@@ -1,6 +1,6 @@
 # MedCheck 
 
-## Visão Geral
+## Documentos
 💉 [**Home**](https://github.com/glopez337/Engenharia-de-software/wiki)<br>
 🖼️ [**Modelagem**](https://github.com/glopez337/Engenharia-de-software/wiki/AS-IS)
 ***
