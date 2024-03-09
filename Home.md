@@ -2,9 +2,14 @@
 ![](https://raw.githubusercontent.com/glopez337/Engenharia-de-software/main/LogoMedCheck.png)
 <br><br><br>
 No agitado dia a dia dos brasileiros, muitas vezes esquecemos de cuidar da nossa saúde. Pensando nisso, criamos o Medcheck, uma plataforma inovadora que tem como objetivo principal manter sua saúde em dia, de forma prática e eficiente que permita aos usuários:
-* Agendamento de consultas médicas;
-* Gestão de medicamentos - Compra, lembrete;
-* Acompanhamento de histórico de vacinação;
+* Agendamento de consultas médicas:<br>
+
+
+* Gestão de medicamentos - Compra, lembrete:<br>
+o Medcheck facilita a retirada dos medicamentos na farmácia. Não precisa mais se preocupar em esperar em filas longas, nós garantimos que seus remédios estejam pagos e prontos para serem retirados.
+
+* Acompanhamento de histórico de vacinação:<br>
+O Medcheck lembra das vacinas que você precisa tomar ou que estão pendentes.
 
 ## Área de domínio - Contexto
 Área de domínio do projeto: Saúde <br><br>
