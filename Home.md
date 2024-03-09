@@ -1,7 +1,7 @@
 # MedCheck
 ![](https://raw.githubusercontent.com/glopez337/Engenharia-de-software/main/LogoMedCheck.png)
 <br><br><br>
-Solução para gerenciamento de consultas mèdicas, farmácia e vacinação. Nosso aplicativo oferece uma plataforma integrada que permita aos usuários:
+No agitado dia a dia dos brasileiros, muitas vezes esquecemos de cuidar da nossa saúde. Pensando nisso, criamos o Medcheck, uma plataforma inovadora que tem como objetivo principal manter sua saúde em dia, de forma prática e eficiente que permita aos usuários:
 * Agendamento de consultas médicas;
 * Gestão de medicamentos - Compra, lembrete;
 * Acompanhamento de histórico de vacinação;
