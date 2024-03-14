@@ -4,4 +4,4 @@
 # Gestão de medicamentos - Compra, lembrete
 ![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/as%20is_medicamento.drawio.png)
 # Acompanhamento de histórico de vacinação
-![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/historico_de_vacina%C3%A7%C3%A3o.drawio.png)
+![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/as_is_historico_de_vacina%C3%A7%C3%A3o.drawio.png)
