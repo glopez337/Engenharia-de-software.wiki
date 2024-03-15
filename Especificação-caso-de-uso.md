@@ -5,7 +5,7 @@
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>Coluna 2</th>
+    <th>agendamento de consulta</th>
   </tr>
   <tr>
     <td>Função</td>
