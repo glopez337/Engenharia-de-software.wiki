@@ -74,9 +74,7 @@ O sistema atualiza o status da consulta como paga.
 
 ## Medicamentos
 
-Ator Principal: Médico
-
-Interessados: Paciente, Farmacêutico
+Atores:Médico,Paciente, Farmacêutico
 
 Fluxo Principal:
 Preescrever Medicamento:
