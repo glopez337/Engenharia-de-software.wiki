@@ -328,40 +328,6 @@
   </tr>
   <tr>
     <td>Função</td>
-    <td>Entregar Medicamento</td>
-  </tr>
-  <tr>
-    <td>Atores</td>
-    <td>Farmacêutico</td>
-  </tr>
-  <tr>
-    <td>Pré-condições</td>
-    <td>O medicamento deve estar disponível no estoque.</td>
-  </tr>
-  <tr>
-    <td>Fluxo principal</td>
-    <td>
-      <ol>
-        <li>O Farmacêutico verifica se o medicamento solicitado pelo Paciente está disponível no estoque.</li>
-        <li>Se o medicamento estiver disponível, o Farmacêutico prepara o medicamento para entrega.</li>
-        <li>O Farmacêutico entrega o medicamento ao Paciente.</li>
-        <li>O Paciente confirma o recebimento do medicamento.</li>
-      </ol>
-    </td>
-  </tr>
-  <tr>
-    <td>Fluxo secundário</td>
-    <td></td>
-  </tr>
-</table>
-
-<table border="1">
-  <tr>
-    <th>Identificação</th>
-    <th>Coluna 2</th>
-  </tr>
-  <tr>
-    <td>Função</td>
     <td>Realizar Pagamento</td>
   </tr>
   <tr>
@@ -392,9 +358,43 @@
 </table>
 
 
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Entregar Medicamento</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Farmacêutico</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>O medicamento deve estar disponível no estoque.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O Farmacêutico verifica se o medicamento solicitado pelo Paciente está disponível no estoque.</li>
+        <li>Se o medicamento estiver disponível, o Farmacêutico prepara o medicamento para entrega.</li>
+        <li>O Farmacêutico entrega o medicamento ao Paciente.</li>
+        <li>O Paciente confirma o recebimento do medicamento.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
+
+
 # Requisitos não funcionais
 
-## agendamento de consulta
 1.Segurança:
 As informações do paciente, incluindo detalhes médicos e pessoais, devem ser criptografadas durante a transmissão e armazenadas de forma segura no banco de dados.
 As credenciais de login dos usuários devem ser protegidas contra ataques de força bruta e outras formas de tentativas de acesso não autorizado.
