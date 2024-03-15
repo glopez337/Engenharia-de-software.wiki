@@ -16,6 +16,5 @@ Deve ser implementada uma estratégia de backup e recuperação de dados para ga
 4.Manutenção:
 O sistema deve ser facilmente atualizável para incluir novos recursos ou corrigir problemas de segurança e desempenho, com um processo de atualização que não interrompa significativamente o funcionamento do sistema.
 Deve ser possível realizar backup e restauração de dados de forma rápida e eficiente para evitar perda de informações críticas.
-
 O sistema deve ser capaz de lidar com um aumento no número de consultas e usuários, sem comprometer o desempenho ou a disponibilidade.
 Deve ser possível adicionar novos médicos e clínicas ao sistema conforme necessário, sem impacto significativo no tempo de resposta ou na qualidade do serviço.
