@@ -6,7 +6,7 @@
 
 
 ## Conteúdo de Modelo
-🖼️ [**Modelagem**](https://github.com/glopez337/Engenharia-de-software/wiki/MODELAGEM:-AS-IS-&-TO-BE)
+🖼️ [**Modelagem**](https://github.com/glopez337/Engenharia-de-software/wiki/MODELAGEM:-AS-IS-&-TO-BE)<br>
 🖼️ [**Casos de Uso**](https://github.com/glopez337/Engenharia-de-software/wiki/Casos-de-Uso)
 
 ## Gestão de Projeto
