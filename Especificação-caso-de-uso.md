@@ -4,7 +4,7 @@
 
 Caso de Uso: Cadastro/Login
 
-Ator Principal: Paciente, Médico
+Atores: Paciente, Médico
 
 Pré-condições: O usuário deve estar registrado no sistema.
 
