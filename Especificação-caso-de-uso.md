@@ -108,47 +108,288 @@
   </tr>
 </table>
 
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Agendar Consulta</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Paciente</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>Paciente deve estar logado no sistema.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O paciente acessa a página de agendamento de consultas.</li>
+        <li>O paciente seleciona o médico desejado e o horário disponível na agenda.</li>
+        <li>O paciente confirma a marcação da consulta.</li>
+        <li>O sistema verifica a disponibilidade do horário selecionado.</li>
+        <li>Se o horário está disponível, a consulta é marcada e o paciente recebe uma confirmação.</li>
+        <li>Se o horário não está disponível, o sistema exibe uma mensagem informando ao paciente e sugere que ele selecione outro horário.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
+
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Realizar Consulta</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Médico, Paciente</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>Consulta agendada deve existir no sistema.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>No horário marcado, o paciente comparece à consulta.</li>
+        <li>O médico acessa a página de consultas agendadas.</li>
+        <li>O médico inicia a consulta e registra as informações relevantes, como diagnóstico, prescrições, etc.</li>
+        <li>Após a consulta, o médico finaliza o registro da consulta no sistema.</li>
+        <li>O sistema marca a consulta como concluída.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
+
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Realizar Pagamento</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Paciente</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>Consulta realizada deve existir no sistema.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O paciente acessa a página de histórico de consultas.</li>
+        <li>O paciente seleciona a consulta que deseja pagar.</li>
+        <li>O paciente visualiza o valor da consulta e seleciona a opção de pagamento.</li>
+        <li>O sistema redireciona o paciente para a página de pagamento, onde ele insere os detalhes do cartão de crédito ou utiliza outro método de pagamento disponível.</li>
+        <li>O sistema processa o pagamento e confirma a transação.</li>
+        <li>O sistema atualiza o status da consulta como paga.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
+
+
 ## Medicamentos
 
-Atores:Médico,Paciente, Farmacêutico
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Prescrever Medicamento</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Médico</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>O paciente deve ter sido consultado pelo médico.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O Médico avalia a condição do paciente.</li>
+        <li>Com base na avaliação, o Médico decide prescrever um medicamento.</li>
+        <li>O Médico seleciona o medicamento apropriado e define a dosagem.</li>
+        <li>O Médico registra a prescrição do medicamento no sistema do paciente.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
 
-Fluxo Principal:
-Preescrever Medicamento:
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Solicitar Medicamento</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Paciente</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>O paciente deve ter uma prescrição médica válida.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O Paciente decide solicitar um medicamento prescrito pelo médico.</li>
+        <li>O Paciente vai a uma farmácia ou local autorizado.</li>
+        <li>O Paciente apresenta a prescrição médica ao Farmacêutico.</li>
+        <li>O Farmacêutico verifica a prescrição e a disponibilidade do medicamento no estoque.</li>
+        <li>Se o medicamento estiver disponível, o Farmacêutico fornece o medicamento ao Paciente.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
 
-O Médico acessa o sistema e seleciona a opção para preescrever um medicamento.
-O Médico seleciona o paciente para o qual está prescrevendo o medicamento.
-O Médico especifica o medicamento, incluindo o nome, a dosagem e as instruções de uso.
-O Médico adiciona qualquer informação adicional necessária, como duração do tratamento ou precauções.
-O Médico salva a prescrição e encerra o processo.
-Solicitar Medicamento:
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Conferir Estoque</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Farmacêutico</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O Farmacêutico acessa o sistema de gerenciamento de estoque.</li>
+        <li>O Farmacêutico verifica a lista de medicamentos disponíveis.</li>
+        <li>O Farmacêutico confere a quantidade em estoque de cada medicamento.</li>
+        <li>O Farmacêutico registra qualquer necessidade de reposição de medicamentos em falta.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
 
-O Paciente acessa o sistema e seleciona a opção para solicitar um medicamento.
-O Paciente visualiza as prescrições médicas disponíveis e seleciona aquela que deseja solicitar.
-O Paciente revisa as informações da prescrição e confirma a solicitação.
-O sistema registra a solicitação e notifica o Farmacêutico sobre a mesma.
-Conferir Estoque:
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Entregar Medicamento</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Farmacêutico</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>O medicamento deve estar disponível no estoque.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O Farmacêutico verifica se o medicamento solicitado pelo Paciente está disponível no estoque.</li>
+        <li>Se o medicamento estiver disponível, o Farmacêutico prepara o medicamento para entrega.</li>
+        <li>O Farmacêutico entrega o medicamento ao Paciente.</li>
+        <li>O Paciente confirma o recebimento do medicamento.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
 
-O Farmacêutico acessa o sistema e verifica as solicitações de medicamentos pendentes.
-O Farmacêutico verifica o estoque atual de medicamentos disponíveis.
-O Farmacêutico compara as solicitações de medicamentos com o estoque disponível.
-Se houver medicamentos suficientes em estoque, o Farmacêutico prossegue para a etapa de entrega de medicamentos. Caso contrário, ele notifica o Médico e/ou o Paciente sobre a falta de estoque.
-Entregar Medicamento:
-
-O Farmacêutico prepara os medicamentos solicitados de acordo com as prescrições médicas.
-O Farmacêutico verifica novamente o medicamento para garantir que está correto e na quantidade apropriada.
-O Farmacêutico entrega o medicamento ao Paciente ou disponibiliza para retirada, conforme a opção escolhida pelo Paciente.
-O Farmacêutico registra a entrega do medicamento no sistema.
-Realizar Pagamento:
-
-O Paciente acessa o sistema e seleciona a opção para realizar o pagamento.
-O Paciente visualiza o valor total a pagar com base nas prescrições médicas solicitadas.
-O Paciente escolhe o método de pagamento desejado e fornece as informações necessárias, como detalhes do cartão de crédito.
-O sistema processa o pagamento e registra a transação.
-Extensões:
-Se o Medicamento não estiver disponível em estoque:
-O Farmacêutico notifica o Médico e/ou o Paciente sobre a situação e aguarda novas instruções.
-Se houver algum problema com o pagamento:
-O sistema notifica o Paciente sobre o problema e fornece instruções adicionais para resolver a questão.
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Realizar Pagamento</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Paciente</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>O medicamento solicitado deve ter sido entregue ao paciente.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O Paciente acessa a página de pagamento.</li>
+        <li>O Paciente seleciona o medicamento a ser pago.</li>
+        <li>O Paciente fornece as informações de pagamento (por exemplo, cartão de crédito).</li>
+        <li>O sistema processa o pagamento.</li>
+        <li>O sistema confirma o pagamento e atualiza o status do pedido.</li>
+        <li>O Paciente recebe um recibo ou confirmação de pagamento.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
 
 
 # Requisitos não funcionais
