@@ -7,6 +7,7 @@
 
 ## Conteúdo de Modelo
 🖼️ [**Modelagem**](https://github.com/glopez337/Engenharia-de-software/wiki/MODELAGEM:-AS-IS-&-TO-BE)
+🖼️ [**Casos de Uso**](https://github.com/glopez337/Engenharia-de-software/wiki/Casos-de-Uso)
 
 ## Gestão de Projeto
 ✏️ [Área de Domínio](https://github.com/glopez337/Engenharia-de-software/wiki/%C3%81rea-de-Dom%C3%ADnio)<br>
