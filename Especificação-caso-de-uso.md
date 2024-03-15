@@ -2,75 +2,111 @@
 
 ## agendamento de consulta
 
-Caso de Uso: Cadastro/Login
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Linha 1, Coluna 2</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Linha 2, Coluna 2</td>
+  </tr>
+  <tr>
+    <td>Prioridade</td>
+    <td>Linha 3, Coluna 2</td>
+  </tr>
+  <tr>
+    <td>Pré-condição</td>
+    <td>Linha 4, Coluna 2</td>
+  </tr>
+  <tr>
+    <td>Pós-condição</td>
+    <td>Linha 5, Coluna 2</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>Linha 6, Coluna 2</td>
+  </tr>
+  <tr>
+    <td>Fluxo secundario</td>
+    <td>Linha 7, Coluna 2</td>
+  </tr>
+</table>
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Cadastro/Login</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Paciente, Médico</td>
+  </tr>
+  <tr>
+    <td>Pré-condição</td>
+    <td>O usuário deve estar registrado no sistema.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O usuário acessa a página de login/cadastro.</li>
+        <li>Se o usuário já possui uma conta, ele insere suas credenciais e faz login.</li>
+        <li>Se o usuário é novo, ele preenche o formulário de registro com informações pessoais.</li>
+        <li>O sistema verifica se os dados fornecidos são válidos.</li>
+        <li>Se os dados são válidos, o usuário é registrado no sistema e redirecionado para a página principal.</li>
+        <li>Se os dados não são válidos, o sistema exibe uma mensagem de erro e solicita que o usuário corrija as informações.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
 
-Atores: Paciente, Médico
-
-Pré-condições: O usuário deve estar registrado no sistema.
-
-Fluxo Principal:
-
-O usuário acessa a página de login/cadastro.
-Se o usuário já possui uma conta, ele insere suas credenciais e faz login.
-Se o usuário é novo, ele preenche o formulário de registro com informações pessoais.
-O sistema verifica se os dados fornecidos são válidos.
-Se os dados são válidos, o usuário é registrado no sistema e redirecionado para a página principal.
-Se os dados não são válidos, o sistema exibe uma mensagem de erro e solicita que o usuário corrija as informações.
-Caso de Uso: Cadastrar Agenda
-
-Ator Principal: Médico
-
-Pré-condições: Médico deve estar logado no sistema.
-
-Fluxo Principal:
-
-O médico acessa a página de gerenciamento de agenda.
-O médico seleciona a opção de adicionar um novo horário de consulta.
-O médico insere as informações da consulta, incluindo data, horário, e qualquer outra informação relevante.
-O sistema verifica se as informações inseridas são válidas.
-Se as informações são válidas, o novo horário de consulta é adicionado à agenda do médico.
-Se as informações não são válidas, o sistema exibe uma mensagem de erro e solicita que o médico corrija as informações.
-Caso de Uso: Agendar Consulta
-
-Ator Principal: Paciente
-
-Pré-condições: Paciente deve estar logado no sistema.
-
-Fluxo Principal:
-
-O paciente acessa a página de agendamento de consultas.
-O paciente seleciona o médico desejado e o horário disponível na agenda.
-O paciente confirma a marcação da consulta.
-O sistema verifica a disponibilidade do horário selecionado.
-Se o horário está disponível, a consulta é marcada e o paciente recebe uma confirmação.
-Se o horário não está disponível, o sistema exibe uma mensagem informando ao paciente e sugere que ele selecione outro horário.
-Caso de Uso: Realizar Consulta
-
-Ator Principal: Médico, Paciente
-
-Pré-condições: Consulta agendada deve existir no sistema.
-
-Fluxo Principal:
-
-No horário marcado, o paciente comparece à consulta.
-O médico acessa a página de consultas agendadas.
-O médico inicia a consulta e registra as informações relevantes, como diagnóstico, prescrições, etc.
-Após a consulta, o médico finaliza o registro da consulta no sistema.
-O sistema marca a consulta como concluída.
-Caso de Uso: Realizar Pagamento
-
-Ator Principal: Paciente
-
-Pré-condições: Consulta realizada deve existir no sistema.
-
-Fluxo Principal:
-
-O paciente acessa a página de histórico de consultas.
-O paciente seleciona a consulta que deseja pagar.
-O paciente visualiza o valor da consulta e seleciona a opção de pagamento.
-O sistema redireciona o paciente para a página de pagamento, onde ele insere os detalhes do cartão de crédito ou utiliza outro método de pagamento disponível.
-O sistema processa o pagamento e confirma a transação.
-O sistema atualiza o status da consulta como paga.
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Coluna 2</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Cadastrar Agenda</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Médico</td>
+  </tr>
+  <tr>
+    <td>Pré-condição</td>
+    <td>Médico deve estar logado no sistema.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O médico acessa a página de gerenciamento de agenda.</li>
+        <li>O médico seleciona a opção de adicionar um novo horário de consulta.</li>
+        <li>O médico insere as informações da consulta, incluindo data, horário, e qualquer outra informação relevante.</li>
+        <li>O sistema verifica se as informações inseridas são válidas.</li>
+        <li>Se as informações são válidas, o novo horário de consulta é adicionado à agenda do médico.</li>
+        <li>Se as informações não são válidas, o sistema exibe uma mensagem de erro e solicita que o médico corrija as informações.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
 
 ## Medicamentos
 
