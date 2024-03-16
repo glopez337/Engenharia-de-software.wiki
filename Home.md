@@ -12,7 +12,7 @@ O Medcheck facilita a retirada dos medicamentos na farmácia. Não precisa mais 
 O Medcheck lembra das vacinas que você precisa tomar ou que estão pendentes.
 
 
-
+oi
 
 
 
