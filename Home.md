@@ -1,7 +1,7 @@
 # MedCheck
 ![](https://raw.githubusercontent.com/glopez337/Engenharia-de-software/main/LogoMedCheck.png)
 <br><br><br>
-No dia a dia agitado dos brasileiros, muitas vezes esquecemos de cuidar da nossa saúde. Pensando nisso, nasce o Medcheck, uma plataforma inovadora que tem como objetivo principal manter sua saúde em dia, de forma prática e eficiente que permita aos usuários:
+No dia a dia agitado dos brasileiros, certamente buscamos ferramentas ágeis e eficientes, de modo que nosso tempo valioso seja aproveitado da melhor forma. Muitas vezes, ao pensarmos em cuidar de nossa saúde, precisamos passar por diferentes processos, desde marcar consultas, solicitar medicamentos, ou agendar vacinas. A partir disso, nasce o Medcheck, uma plataforma inovadora que tem como objetivo principal consolidar tudo de mais importante para a sua saúde em um só lugar. Essa aplicação prática e eficiente permite aos usuários:
 * Agendamento de consultas médicas:<br>
 O Medcheck torna mais fácil marcar consultas, eliminando a necessidade de esperar em filas ou fazer ligações para agendar. Com o Medcheck, você pode agendar suas consultas de forma online.
 
