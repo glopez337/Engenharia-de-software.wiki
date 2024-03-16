@@ -29,8 +29,8 @@
 <td>Falha nas integrações entre componentes</td>
 </tr>
 <tr>
-<td>Mudança de escopo</td>
-<td>Necessidade de novas funcionalidades no projeto</td>
+<td>Falta ou afastamento de funcionários</td>
+<td>Necessidade pontual de ausência por parte da equipe desenvolvedora</td>
 </tr>
 
 </table>
