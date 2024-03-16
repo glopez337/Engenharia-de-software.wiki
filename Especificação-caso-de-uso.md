@@ -51,18 +51,18 @@
   </tr>
   <tr>
     <td>Pré-condição</td>
-    <td>O usuário deve estar registrado no sistema.</td>
+    <td></td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
     <td>
       <ol>
         <li>O usuário acessa a página de login/cadastro.</li>
-        <li>Se o usuário já possui uma conta, ele insere suas credenciais e faz login.</li>
+        <li>Se o usuário já possui uma conta, ele insere login e senha.</li>
         <li>Se o usuário é novo, ele preenche o formulário de registro com informações pessoais.</li>
         <li>O sistema verifica se os dados fornecidos são válidos.</li>
         <li>Se os dados são válidos, o usuário é registrado no sistema e redirecionado para a página principal.</li>
-        <li>Se os dados não são válidos, o sistema exibe uma mensagem de erro e solicita que o usuário corrija as informações.</li>
+        <li>Se os dados não são válidos, o sistema exibe uma mensagem de erro e solicita que o usuário preencha login e senha novamente.</li>
       </ol>
     </td>
   </tr>
@@ -87,7 +87,7 @@
   </tr>
   <tr>
     <td>Pré-condição</td>
-    <td>Médico deve estar logado no sistema.</td>
+    <td>Médico deve estar cadastrado no sistema.</td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
@@ -95,9 +95,9 @@
       <ol>
         <li>O médico acessa a página de gerenciamento de agenda.</li>
         <li>O médico seleciona a opção de adicionar um novo horário de consulta.</li>
-        <li>O médico insere as informações da consulta, incluindo data, horário, e qualquer outra informação relevante.</li>
+        <li>O médico insere as informações da consulta(data e horário).</li>
         <li>O sistema verifica se as informações inseridas são válidas.</li>
-        <li>Se as informações são válidas, o novo horário de consulta é adicionado à agenda do médico.</li>
+        <li>Se as informações são válidas, o novo horário de consulta é disponibilizado na agenda do médico.</li>
         <li>Se as informações não são válidas, o sistema exibe uma mensagem de erro e solicita que o médico corrija as informações.</li>
       </ol>
     </td>
@@ -123,7 +123,7 @@
   </tr>
   <tr>
     <td>Pré-condições</td>
-    <td>Paciente deve estar logado no sistema.</td>
+    <td>Paciente deve estar cadastrado no sistema.</td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
@@ -159,7 +159,7 @@
   </tr>
   <tr>
     <td>Pré-condições</td>
-    <td>Consulta agendada deve existir no sistema.</td>
+    <td>A consulta precisa estar marcada.</td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
