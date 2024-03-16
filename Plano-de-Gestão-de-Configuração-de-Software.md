@@ -37,6 +37,6 @@ Responsável por revisão: Gabriel<br>
 Nosso repositório está sendo organizado na Wiki do projeto, que por sua vez está dividida em blocos com base nas entregas do projeto.
 
 ### Processo de controle de alterações e versionamento.<br>
-Nosso processo de alteração consiste em fazer a alteração na Wiki, com uma mensagem do próprio Git com o resumo da alteração e caso precisamos ver uma versão antiga, entramos no histórico da pagina da Wiki e selecionamos a alteração que desejamos ver.
+Nosso processo de alteração consiste em fazer a alteração na Wiki, com uma mensagem do próprio Git com o resumo da alteração e a versão em que estamos, caso precisamos ver uma versão antiga, entramos no histórico da pagina da Wiki e selecionamos a alteração/versão que desejamos ver.
 
 [Controle de Atualizações de Arquivos](https://github.com/glopez337/Engenharia-de-software/commits/main/)
