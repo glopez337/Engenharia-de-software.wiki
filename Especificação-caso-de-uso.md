@@ -166,10 +166,8 @@
     <td>
       <ol>
         <li>No horário marcado, o paciente comparece à consulta.</li>
-        <li>O médico acessa a página de consultas agendadas.</li>
         <li>O médico inicia a consulta e registra as informações relevantes, como diagnóstico, prescrições, etc.</li>
-        <li>Após a consulta, o médico finaliza o registro da consulta no sistema.</li>
-        <li>O sistema marca a consulta como concluída.</li>
+        <li>Após a consulta, o médico finaliza a consulta no sistema.</li>
       </ol>
     </td>
   </tr>
@@ -194,7 +192,7 @@
   </tr>
   <tr>
     <td>Pré-condições</td>
-    <td>Consulta realizada deve existir no sistema.</td>
+    <td>Consulta deve ter sido realizada.</td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
@@ -241,7 +239,6 @@
       <ol>
         <li>O Médico avalia a condição do paciente.</li>
         <li>Com base na avaliação, o Médico decide prescrever um medicamento.</li>
-        <li>O Médico seleciona o medicamento apropriado e define a dosagem.</li>
         <li>O Médico registra a prescrição do medicamento no sistema do paciente.</li>
       </ol>
     </td>
