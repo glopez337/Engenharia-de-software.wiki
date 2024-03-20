@@ -144,38 +144,6 @@
   </tr>
 </table>
 
-<table border="1">
-  <tr>
-    <th>Identificação</th>
-    <th>Coluna 2</th>
-  </tr>
-  <tr>
-    <td>Função</td>
-    <td>Realizar Consulta</td>
-  </tr>
-  <tr>
-    <td>Atores</td>
-    <td>Médico, Paciente</td>
-  </tr>
-  <tr>
-    <td>Pré-condições</td>
-    <td>A consulta precisa estar marcada.</td>
-  </tr>
-  <tr>
-    <td>Fluxo principal</td>
-    <td>
-      <ol>
-        <li>No horário marcado, o paciente comparece à consulta.</li>
-        <li>O médico inicia a consulta e registra as informações relevantes, como diagnóstico, prescrições, etc.</li>
-        <li>Após a consulta, o médico finaliza a consulta no sistema.</li>
-      </ol>
-    </td>
-  </tr>
-  <tr>
-    <td>Fluxo secundário</td>
-    <td></td>
-  </tr>
-</table>
 
 <table border="1">
   <tr>
