@@ -6,7 +6,7 @@ No dia a dia agitado dos brasileiros, certamente buscamos ferramentas ágeis e e
 O Medcheck torna mais fácil marcar consultas, eliminando a necessidade de esperar em filas ou fazer ligações para agendar. Com o Medcheck, você pode agendar suas consultas de forma online.
 
 * Gestão de medicamentos:<br>
-O Medcheck facilita a retirada dos medicamentos na farmácia. Não precisa mais se preocupar em esperar em filas longas, nós garantimos que seus remédios estejam pagos e prontos para serem retirados.
+O Medcheck facilita a retirada dos medicamentos na farmácia. Não precisa mais se preocupar em esperar em filas longas, nós garantimos que seus remédios estejam prontos para serem retirados.
 
 * Acompanhamento de histórico de vacinação:<br>
 O Medcheck lembra das vacinas que você precisa tomar ou que estão pendentes.
