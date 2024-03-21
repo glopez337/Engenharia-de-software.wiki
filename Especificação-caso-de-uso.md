@@ -1,58 +1,13 @@
 # Especificação caso de uso
 
-<table border="1">
-  <tr>
-    <th>Identificação</th>
-    <th>Função</th>
-  </tr>
-  <tr>
-    <td>AC1</td>
-    <td>Cadastro/Login</td>
-  </tr>
-  <tr>
-    <td>AC2</td>
-    <td>Cadastrar Agenda</td>
-  </tr>
-  <tr>
-    <td>AC3</td>
-    <td>Agendar Consulta</td>
-  </tr>
-  <tr>
-    <td>UG1</td>
-    <td>Realizar Pagamento</td>
-  </tr>
-  <tr>
-    <td>MD1</td>
-    <td>Solicitar Medicamento</td>
-  </tr>
-  <tr>
-    <td>MD2</td>
-    <td>Conferir Estoque</td>
-  </tr>
-  <tr>
-    <td>HV1</td>
-    <td>Apresentar Carteirinha</td>
-  </tr>
-<tr>
-    <td>HV2</td>
-    <td>Conferir Histórico</td>
-  </tr>
-<tr>
-    <td>HV3</td>
-    <td>Visualizar Vacina Pendentes</td>
-  </tr>
-
-</table>
 
 
-
-
-
+# Agendamento de Consulta
 
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>AC1</th>
+    <th>Agendamento de consultas médicas</th>
   </tr>
   <tr>
     <td>Função</td>
@@ -88,7 +43,7 @@
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>AC2</th>
+    <th>Agendamento de consultas médicas</th>
   </tr>
   <tr>
     <td>Função</td>
@@ -124,7 +79,7 @@
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>AC3</th>
+    <th>Agendamento de consultas médicas</th>
   </tr>
   <tr>
     <td>Função</td>
@@ -161,7 +116,7 @@
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>UG1</th>
+    <th>Agendamento de consultas médicas</th>
   </tr>
   <tr>
     <td>Função</td>
@@ -194,10 +149,11 @@
   </tr>
 </table>
 
+# Prescrição de Medicamento
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>MD1</th>
+    <th>Gestão de medicamentos</th>
   </tr>
   <tr>
     <td>Função</td>
@@ -228,7 +184,7 @@
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>MD2</th>
+    <th>Gestão de medicamentos</th>
   </tr>
   <tr>
     <td>Função</td>
@@ -260,7 +216,44 @@
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>HV1</th>
+    <th>Gestão de medicamentos</th>
+  </tr>
+  <tr>
+    <td>Função</td>
+    <td>Realizar Pagamento</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Paciente</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>Medicamento solicitado e reservado.</td>
+  </tr>
+  <tr>
+    <td>Fluxo principal</td>
+    <td>
+      <ol>
+        <li>O paciente acessa a página de pagamentos</li>
+        <li>O paciente visualiza pagamentos pendentes</li>
+        <li>O paciente visualiza o valor e seleciona a opção de pagamento.</li>
+        <li>O sistema redireciona o paciente para a página de pagamento</li>
+        <li>O sistema processa o pagamento e confirma a transação.</li>
+        <li>O sistema atualiza o status para pago.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td>Fluxo secundário</td>
+    <td></td>
+  </tr>
+</table>
+
+# Histórico de Vacinação
+<table border="1">
+  <tr>
+    <th>Identificação</th>
+    <th>Acompanhamento de histórico de vacinação</th>
   </tr>
   <tr>
     <td>Função</td>
@@ -292,7 +285,7 @@
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>HV2</th>
+    <th>Acompanhamento de histórico de vacinação</th>
   </tr>
   <tr>
     <td>Função</td>
@@ -324,7 +317,7 @@
 <table border="1">
   <tr>
     <th>Identificação</th>
-    <th>HV3</th>
+    <th>Acompanhamento de histórico de vacinação</th>
   </tr>
   <tr>
     <td>Função</td>
