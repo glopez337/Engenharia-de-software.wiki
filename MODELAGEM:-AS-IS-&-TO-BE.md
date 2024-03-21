@@ -136,3 +136,18 @@ Nome: Consultar histórico de vacina e visualiza vacinas necessárias<br>
 Dado de entrada: N/A<br>
 Detalhamento: O paciente irá consultar seu histórico de vacinação e irá ver quais as vacinas que ele ainda não tomou.<br>
 Dado de saída: N/A<br>
+
+## Melhorias: As Is -> To Be
+
+Para agendamento de consulta, o sistema passa a:
+> Verificar agenda do médico<br>
+> Agendar consulta <br>
+> Emitir fatura para pagamento<br>
+> Enviar fatura para o convênio<br>
+
+Para prescrição de medicamentos, o sistema passa a:
+> Emissão de fatura <br>
+
+Para acompanhamento de vacinas, o sistema passa a:
+> Verificação de Carteirinha <br>
+> Exibir vacinas pendentes <br>
