@@ -13,6 +13,6 @@
 
 ## 🗂️ Documentos
 > 📄 [**Canvas**](https://github.com/glopez337/Engenharia-de-software/wiki/Canvas)<br>
-> 📄 [**Plano de GCS**](https://github.com/glopez337/Engenharia-de-software/wiki/Plano-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software)
-
+> 📄 [**Plano de GCS**](https://github.com/glopez337/Engenharia-de-software/wiki/Plano-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software)<br>
+> 📄 [**Escopo**](https://github.com/glopez337/Engenharia-de-software/wiki/Plano-de-Projeto:-Escopo)
 
