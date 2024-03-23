@@ -93,61 +93,73 @@ H11:<br>
   <tr>
     <th>ID</th>
     <th>Funcionalidade</th>
+    <th>Descrição história</th>
     <th>Prioridade</th>
   </tr>
   <tr>
     <td>1</td>
     <td>Cadastrar Paciente</td>
+    <td>Como paciente , eu posso fazer o cadastro e login para marcar minha consulta.</td>
     <td>Muito Alta</td>
   </tr>
   <tr>
     <td>2</td>
     <td>Cadastrar Médicos</td>
+    <td>Como médico , eu posso fazer o cadastro e login para cadastrar minha agenda.</td>
     <td>Média</td>
   </tr>
   <tr>
     <td>3</td>
     <td>Cadastrar Agenda</td>
+    <td>Como médico, eu posso fazer o cadastro da minha agenda para o paciente marcar sua consulta.</td>
     <td>Média</td>
   </tr>
   <tr>
     <td>4</td>
-    <td>Atualizar Agenda</td>
+    <td>Agendar consulta</td>
+    <td>Como paciente , eu posso agendar minha consulta com base na agenda do médico, para receber meu diagnóstico.</td>
     <td>Muito Alta</td>
   </tr>
   <tr>
     <td>5</td>
     <td>Solicitar Medicamento</td>
+    <td>Como paciente, eu posso solicitar meus medicamentos para para retira-los depois.</td>
     <td>Muito Alta</td>
   </tr>
   <tr>
     <td>6</td>
     <td>Conferir Estoque</td>
+    <td>Como paciente, eu posso solicitar meus medicamentos para para retira-los depois.</td>
     <td>Média</td>
   </tr>
   <tr>
     <td>7</td>
     <td>Atualizar Estoque</td>
+    <td> Como farmacêutico, eu posso conferir o estoque para reservar os medicamentos do paciente.</td>
     <td>Muito Alta</td>
   </tr>
   <tr>
     <td>8</td>
     <td>Apresentar Carteirinha</td>
+    <td> Como paciente , eu posso apresentar minha carteira de vacinação para um profissional da saúde conferir meu histórico.</td>
     <td>Média</td>
   </tr>
   <tr>
     <td>9</td>
     <td>Conferir Histórico</td>
+    <td>Como profissional da saúde, eu posso conferir o histórico de vacinação do paciente para indicar vacinas a serem tomadas.</td>
     <td>Média</td>
   </tr>
   <tr>
     <td>10</td>
     <td>Exibir status das Vacinas</td>
+    <td>Como paciente , eu visualizar o cronograma das minhas vacinas para saber as próximas vacinas a serem tomadas.</td>
     <td>Alta</td>
   </tr>
   <tr>
     <td>11</td>
     <td>Realizar Pagamento</td>
+    <td> Como paciente , eu posso realizar o pagamento para pagar minha consulta.</td>
     <td>Muito Alta</td>
   </tr>
 </table>
