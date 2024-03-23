@@ -88,3 +88,66 @@ H11:<br>
 
 
 3. Definir o escopo inicial do projeto: backlog do produto: funcionalidades devidamente identificadas e priorizadas.
+
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Funcionalidade</th>
+    <th>Prioridade</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Cadastrar Paciente</td>
+    <td>Muito Alta</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Cadastrar Médicos</td>
+    <td>Média</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Cadastrar Agenda</td>
+    <td>Média</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Atualizar Agenda</td>
+    <td>Muito Alta</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Solicitar Medicamento</td>
+    <td>Muito Alta</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Conferir Estoque</td>
+    <td>Média</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>Atualizar Estoque</td>
+    <td>Muito Alta</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>Apresentar Carteirinha</td>
+    <td>Média</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>Conferir Histórico</td>
+    <td>Média</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>Exibir status das Vacinas</td>
+    <td>Alta</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td>Realizar Pagamento</td>
+    <td>Muito Alta</td>
+  </tr>
+</table>
