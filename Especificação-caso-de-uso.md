@@ -22,6 +22,10 @@
     <td></td>
   </tr>
   <tr>
+    <td>Pós-condição</td>
+    <td>O paciente é registrado no sistema e redirecionado para a página principal.</td>
+  </tr>
+  <tr>
     <td>Fluxo principal</td>
     <td>
       <ol>
@@ -58,6 +62,10 @@
     <td>Médico deve estar cadastrado no sistema.</td>
   </tr>
   <tr>
+    <td>Pós-condição</td>
+    <td>O novo horário de consulta é disponibilizado na agenda do médico.</td>
+  </tr>
+  <tr>
     <td>Fluxo principal</td>
     <td>
       <ol>
@@ -92,6 +100,10 @@
   <tr>
     <td>Pré-condições</td>
     <td>Paciente deve estar cadastrado no sistema.</td>
+  </tr>
+  <tr>
+    <td>Pós-condição</td>
+    <td>A consulta é marcada e o paciente recebe uma confirmação.</td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
@@ -131,6 +143,10 @@
     <td>Consulta deve ter sido realizada.</td>
   </tr>
   <tr>
+    <td>Pós-condição</td>
+    <td>O status do pagamento é atualizado para "pago".</td>
+  </tr>
+  <tr>
     <td>Fluxo principal</td>
     <td>
       <ol>
@@ -168,6 +184,10 @@
     <td>O paciente deve ter uma prescrição médica válida.</td>
   </tr>
   <tr>
+    <td>Pós-condição</td>
+    <td>O medicamento é solicitado pelo paciente.</td>
+  </tr>
+  <tr>
     <td>Fluxo principal</td>
     <td>
       <ol>
@@ -197,6 +217,10 @@
   <tr>
     <td>Pré-condições</td>
     <td></td>
+  </tr>
+  <tr>
+    <td>Pós-condição</td>
+    <td>O farmacêutico verifica e atualiza a lista de medicamentos disponíveis no estoque.</td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
@@ -229,6 +253,10 @@
   <tr>
     <td>Pré-condições</td>
     <td>Medicamento solicitado e reservado.</td>
+  </tr>
+  <tr>
+    <td>Pós-condição</td>
+    <td>O status do pagamento pelo medicamento é atualizado para "pago".</td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
@@ -268,6 +296,10 @@
     <td></td>
   </tr>
   <tr>
+    <td>Pós-condição</td>
+    <td>O usuário visualiza o histórico de vacinação ou digitaliza a carteirinha, conforme apropriado.</td>
+  </tr>
+  <tr>
     <td>Fluxo principal</td>
     <td>
       <ol>
@@ -300,6 +332,10 @@
     <td>Ter a carteirinha cadastrada</td>
   </tr>
   <tr>
+    <td>Pós-condição</td>
+    <td>O profissional da saúde analisa os dados da carteirinha, sinaliza as vacinas pendentes e registra a análise.</td>
+  </tr>
+  <tr>
     <td>Fluxo principal</td>
     <td>
       <ol>
@@ -321,7 +357,7 @@
   </tr>
   <tr>
     <td>Função</td>
-    <td>Conferir Estoque</td>
+    <td>Visualizar Histórico de Vacinação</td>
   </tr>
   <tr>
     <td>Atores</td>
@@ -330,6 +366,10 @@
   <tr>
     <td>Pré-condições</td>
     <td></td>
+  </tr>
+  <tr>
+    <td>Pós-condição</td>
+    <td>O paciente visualiza o histórico de vacinação e as vacinas pendentes.</td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
