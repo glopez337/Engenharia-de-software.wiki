@@ -7,3 +7,5 @@ Levando em consideração os casos de uso do seu projeto:
 3. Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = $70,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.
 
 4. Publique as estimativas na wiki do git e publique o link.
+
+![](https://github.com/glopez337/Engenharia-de-software/blob/main/canvas/Estimativa.png)
