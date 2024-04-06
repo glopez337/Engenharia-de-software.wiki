@@ -10,6 +10,7 @@
 ## 🎯Gestão de Projeto
 > ✏️ [**Área de Domínio**](https://github.com/glopez337/Engenharia-de-software/wiki/%C3%81rea-de-Dom%C3%ADnio)<br>
 > ✏️ [**Análise de Projeto**](https://github.com/glopez337/Engenharia-de-software/wiki/analise) <br>
+> ✏️ [**Estimativas**](https://github.com/glopez337/Engenharia-de-software/wiki/Estimativas)<br>
 
 ## 🗂️ Documentos
 > 📄 [**Canvas**](https://github.com/glopez337/Engenharia-de-software/wiki/Canvas)<br>
