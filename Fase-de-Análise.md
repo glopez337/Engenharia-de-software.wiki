@@ -94,13 +94,12 @@ O sistema processa o pagamento realizado pelo paciente e confirma a transação 
 **Operação de Atualização do Status do Pagamento para "Pago":**<br>
 Após a confirmação da transação, o sistema atualiza o status do pagamento relacionado à consulta para "pago" no sistema.<br><br>
 
+***
 
 ### Prescrição de Medicamento
 
 **Operação de Decisão do Medicamento Prescrito:**<br>
 O paciente decide qual medicamento prescrito pelo médico deseja solicitar.<br><br>
-
-***
 
 **Operação de Acesso ao Sistema de Gerenciamento de Estoque:**<br>
 O farmacêutico acessa o sistema específico no qual é realizado o gerenciamento de estoque de medicamentos.<br><br>
@@ -109,31 +108,42 @@ O farmacêutico acessa o sistema específico no qual é realizado o gerenciament
 **Operação de Verificação e Atualização da Lista de Medicamentos Disponíveis:**<br>
 O farmacêutico verifica a lista de medicamentos disponíveis no estoque e realiza atualizações, se necessário, para refletir as informações mais recentes sobre a disponibilidade dos medicamentos.<br><br>
 
-***
-
-**Operação de Acesso à Página de Pagamentos:**<br>
-O paciente acessa a página específica no sistema para realizar o pagamento do medicamento solicitado e reservado.<br><br>
-
-**Operação de Visualização de Pagamentos Pendentes:**<br>
-O paciente visualiza os pagamentos pendentes relacionados ao medicamento solicitado e reservado.<br><br>
-
-**Operação de Visualização do Valor e Seleção de Opção de Pagamento:**<br>
-O paciente visualiza o valor do pagamento pendente pelo medicamento e seleciona a opção de pagamento desejada (cartão de crédito, boleto bancário, etc.).<br><br>
-
-**Operação de Redirecionamento para a Página de Pagamento:**<br>
-O sistema redireciona o paciente para a página específica do meio de pagamento escolhido para concluir a transação.<br><br>
-
-**Operação de Processamento do Pagamento e Confirmação da Transação:**<br>
-O sistema processa o pagamento realizado pelo paciente e confirma a transação após receber a confirmação do meio de pagamento utilizado.<br><br>
-
-
-**Operação de Atualização do Status do Pagamento para "Pago":**<br>
-Após a confirmação da transação, o sistema atualiza o status do pagamento relacionado ao medicamento para "pago" no sistema.<br><br>
-
-
-
 ## 📌  Operações candidatas a serviço do projeto
 
+### Agendamento de Consultas Médicas
+
+**Serviço de Autenticação:**<br>
+Operações: Realizar login, Se Cadastrar no sistema<br>
+Detalhamento: Provê funcionalidades para autenticação de usuários no sistema e para o cadastro de novos usuários.<br><br>
+
+**Serviço de Consulta de Agenda:**<br>
+Operações: Verificar agenda do médico<br>
+Detalhamento: Fornece acesso à agenda do médico para visualização e envio ao paciente.<br><br>
+
+**Serviço de Marcação de Consulta:**<br>
+Operações: Solicitar Consulta, Escolher uma data disponível, Agendar consulta<br>
+Detalhamento: Gerencia o processo de marcação de consultas, permitindo que os pacientes solicitem, escolham datas disponíveis e agendem consultas com base na disponibilidade do médico.<br><br>
+
+
+**Serviço de Gerenciamento de Consultas:**<br>
+Operações: Cadastrar Agenda de consulta, Realizar consulta, Emitir Fatura para pagamento, Comparecer a consulta, Realizar Pagamento, Enviar a fatura para o convênio<br>
+Detalhamento: Gerencia todo o ciclo de vida das consultas, desde o cadastro da agenda do médico até o pagamento e faturamento, incluindo a realização e comparecimento das consultas, emissão de faturas e interação com convênios para pagamento.<br><br>
+
+***
+### Gestão de medicamentos - Compra, lembrete
+
+**Serviço de Prescrição de Medicamentos:**<br>
+Operações: Fornece Prescrição com base na necessidade<br>
+Detalhamento: Este serviço permite que os médicos prescrevam medicamentos com base no diagnóstico do paciente, fornecendo uma prescrição detalhada dos medicamentos necessários.<br><br>
+
+**Serviço de Solicitação e Gerenciamento de Medicamentos:**<br>
+Operações: Solicita medicamento, Emite Fatura, Realiza Pagamento, Disponibiliza medicamento<br>
+Detalhamento: Gerencia o processo de solicitação, pagamento e disponibilização de medicamentos. Inclui a emissão de faturas para pagamento, pagamento por parte do usuário e disponibilização dos medicamentos após confirmação do pagamento.<br><br>
+
+
+**Serviço de Retirada de Medicamentos:**<br>
+Operações: Retira Medicamento<br>
+Detalhamento: Este serviço permite que os pacientes retirem os medicamentos prescritos na farmácia após a disponibilização e reserva feitas pelo farmacêutico.<br><br>
 ## 📌  Serviços candidatos do projeto: Entidade, Tarefa, Utilitários
 
 ## 📌 Análise de gaps 
