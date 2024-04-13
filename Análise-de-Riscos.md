@@ -13,4 +13,4 @@
 * Problemas de desempenho do sistema (falhas constantes e lentidão)
 * Problemas de integração com sistemas existentes.
 
-## ⚠ Lista priorizada, com plano de mitigação, contingência e fase relacionada.
+## ⚠ Lista priorizada, com plano de mitigação, contingência e fase relacionada
