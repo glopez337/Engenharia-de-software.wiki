@@ -14,3 +14,5 @@
 * Problemas de integração com sistemas existentes.
 
 ## ⚠ Lista priorizada, com plano de mitigação, contingência e fase relacionada
+
+![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/Riscos.png)
