@@ -11,4 +11,6 @@
 ### Riscos de tecnologia
 * Falhas de segurança de dados (problemas em protocolos de segurança e integridade da informação)
 * Problemas de desempenho do sistema (falhas constantes e lentidão)
-* Problemas de integração com sistemas existentes
+* Problemas de integração com sistemas existentes.
+
+## ⚠ Lista priorizada, com plano de mitigação, contingência e fase relacionada.
