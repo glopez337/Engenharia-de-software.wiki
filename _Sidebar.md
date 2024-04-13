@@ -12,6 +12,7 @@
 > ✏️ [**Área de Domínio**](https://github.com/glopez337/Engenharia-de-software/wiki/%C3%81rea-de-Dom%C3%ADnio)<br>
 > ✏️ [**Análise de Projeto**](https://github.com/glopez337/Engenharia-de-software/wiki/analise) <br>
 > ✏️ [**Estimativas**](https://github.com/glopez337/Engenharia-de-software/wiki/Estimativas)<br>
+> ✏️ [**Análise de Riscos**](https://github.com/glopez337/Engenharia-de-software/wiki/An%C3%A1lise-de-Riscos)<br>
 
 ## 🗂️ Documentos
 > 📄 [**Canvas**](https://github.com/glopez337/Engenharia-de-software/wiki/Canvas)<br>
