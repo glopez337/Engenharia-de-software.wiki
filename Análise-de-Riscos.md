@@ -1,7 +1,7 @@
 ## ⚠ Riscos do Projeto
 
 ### Riscos de pessoas
-* Escassez de profissionais da saúde (falta de especialistas que atendam nossas demandas na área da saúde)
+* Expectativas irrealistas dos usuários (falta de comunicação clara entre expectativas de entrega)
 * Resistência à adoção tecnológica (dificuldade em adesão do público alvo à nossa aplicação)
 * Falta de envolvimento dos Stakeholders (envolvimento inadequado das peças chaves do projeto)
 ### Riscos de projeto
