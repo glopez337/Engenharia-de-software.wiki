@@ -10,6 +10,10 @@
 ## Agendamento de consultas médicas
 ![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/Processo_To_Be_Agendamento.drawio.png)
 
+## Gestão de medicamentos - Compra, lembrete
+![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/to_be_medicamento.drawio.png)
+
+## Tarefas To Be - Agendamento de Consulta
 Nome: Realizar login<br>
 Dado de entrada: N/A<br>
 Detalhamento: O usuário realizará o login no nosso sistema.<br>
@@ -70,8 +74,7 @@ Dado de entrada: Fatura para pagamento da consulta<br>
 Detalhamento: O sistema enviará a fatura para o convênio realizar o pagamento.<br>
 Dado de saída: N/A<br>
 
-## Gestão de medicamentos - Compra, lembrete
-![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/to_be_medicamento.drawio.png)
+## Tarefas To Be - Gestão de medicamentos
 
 Nome: Fornece Prescrição com base na necessidade<br>
 Dado de entrada: N/A<br>
@@ -119,8 +122,7 @@ Para agendamento de consulta, o sistema passa a:
 > Enviar fatura para o convênio<br>
 
 Para prescrição de medicamentos, o sistema passa a:
+> Verifica prescrição <br>
+> Reserva medicamento <br>
 > Emissão de fatura <br>
 
-Para acompanhamento de vacinas, o sistema passa a:
-> Verificação de Carteirinha <br>
-> Exibir vacinas pendentes <br>
