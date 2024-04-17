@@ -3,8 +3,7 @@
 ![](https://github.com/glopez337/Engenharia-de-software/blob/main/Agedamento.png)
 ## Gestão de medicamentos - Compra, lembrete
 ![](https://raw.githubusercontent.com/glopez337/Engenharia-de-software/main/diagramas/as%20is_medicamento.drawio.png)
-## Acompanhamento de histórico de vacinação
-![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/as_is_historico_de_vacina%C3%A7%C3%A3o.drawio.png)
+
 
 # TO BE
 
@@ -109,33 +108,7 @@ Dado de entrada: N/A<br>
 Detalhamento: O paciente irá retirar o medicamento na farmácia.<br>
 Dado de saída: Medicamento<br>
 
-## Acompanhamento de histórico de vacinação
-![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/to_be_historico_de_vacina%C3%A7%C3%A3o.drawio.png)
 
-Nome: Consultar histórico de vacinação<br>
-Dado de entrada: N/A<br>
-Detalhamento: O paciente solicitará a consulta do seu histórico de vacinação.<br>
-Dado de saída: N/A<br>
-
-Nome: Conferir se tem login<br>
-Dado de entrada: N/A<br>
-Detalhamento: O sistema irá verificar se o usuário está logado ou possui login.<br>
-Dado de saída: N/A<br>
-
-Nome: Pedir Cadastro do paciente<br>
-Dado de entrada: N/A<br>
-Detalhamento: O sistema solicitará para o paciente realizar seu cadastro.<br>
-Dado de saída: N/A<br>
-
-Nome: Fazer Login<br>
-Dado de entrada: N/A<br>
-Detalhamento: O paciente irá logar no sistema.<br>
-Dado de saída: N/A<br>
-
-Nome: Consultar histórico de vacina e visualiza vacinas necessárias<br>
-Dado de entrada: N/A<br>
-Detalhamento: O paciente irá consultar seu histórico de vacinação e irá ver quais as vacinas que ele ainda não tomou.<br>
-Dado de saída: N/A<br>
 
 ## Melhorias: As Is -> To Be
 
