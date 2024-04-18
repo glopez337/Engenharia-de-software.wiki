@@ -2,6 +2,10 @@
 
 ### Agendamento de Consulta
 
+* Verificar agenda do médico
+* Agendar consulta
+* Emitir Fatura
+* Enviar Fatura pro Convênio
 
 ### Gestão de Medicamentos
 * Verificar prescrição do usuário, feita via scan
@@ -110,40 +114,126 @@ O farmacêutico verifica a lista de medicamentos disponíveis no estoque e reali
 
 ## 📌  Operações candidatas a serviço do projeto
 
-### Agendamento de Consultas Médicas
+* Operação de Login/Cadastro
+* Operação de Autenticação de Usuário
+* Operação de Registro de Novo Usuário
+* Operação de Validação de Dados
+* Operação de Redirecionamento (para página principal ou de erro)
+* Operação de Acesso à Página de Gerenciamento de Agenda
+* Operação de Adicionar Novo Horário de Consulta
+* Operação de Inserção de Informações da Consulta
+* Operação de Validação de Informações
+* Operação de Disponibilização do Novo Horário na Agenda
+* Operação de Exibição de Mensagem de Erro (para validação)
+* Operação de Acesso à Página de Agendamento de Consultas
+* Operação de Seleção de Médico e Horário Disponível
+* Operação de Confirmação da Marcação da Consulta
+* Operação de Verificação de Disponibilidade do Horário
+* Operação de Marcação da Consulta e Envio de Confirmação
+* Operação de Exibição de Mensagem de Indisponibilidade
+* Operação de Acesso à Página de Pagamentos
+* Operação de Visualização de Pagamentos Pendentes
+* Operação de Visualização do Valor e Seleção de Opção de Pagamento
+* Operação de Redirecionamento para a Página de Pagamento
+* Operação de Processamento do Pagamento e Confirmação da Transação
+* Operação de Atualização do Status do Pagamento para "Pago"
+* Operação de Decisão do Medicamento Prescrito
+* Operação de Acesso ao Sistema de Gerenciamento de Estoque
+* Operação de Verificação e Atualização da Lista de Medicamentos Disponíveis
 
-**Serviço de Autenticação:**<br>
-Operações: Realizar login, Se Cadastrar no sistema<br>
-Detalhamento: Provê funcionalidades para autenticação de usuários no sistema e para o cadastro de novos usuários.<br><br>
-
-**Serviço de Consulta de Agenda:**<br>
-Operações: Verificar agenda do médico<br>
-Detalhamento: Fornece acesso à agenda do médico para visualização e envio ao paciente.<br><br>
-
-**Serviço de Marcação de Consulta:**<br>
-Operações: Solicitar Consulta, Escolher uma data disponível, Agendar consulta<br>
-Detalhamento: Gerencia o processo de marcação de consultas, permitindo que os pacientes solicitem, escolham datas disponíveis e agendem consultas com base na disponibilidade do médico.<br><br>
-
-
-**Serviço de Gerenciamento de Consultas:**<br>
-Operações: Cadastrar Agenda de consulta, Realizar consulta, Emitir Fatura para pagamento, Comparecer a consulta, Realizar Pagamento, Enviar a fatura para o convênio<br>
-Detalhamento: Gerencia todo o ciclo de vida das consultas, desde o cadastro da agenda do médico até o pagamento e faturamento, incluindo a realização e comparecimento das consultas, emissão de faturas e interação com convênios para pagamento.<br><br>
-
-***
-### Gestão de medicamentos - Compra, lembrete
-
-**Serviço de Prescrição de Medicamentos:**<br>
-Operações: Fornece Prescrição com base na necessidade<br>
-Detalhamento: Este serviço permite que os médicos prescrevam medicamentos com base no diagnóstico do paciente, fornecendo uma prescrição detalhada dos medicamentos necessários.<br><br>
-
-**Serviço de Solicitação e Gerenciamento de Medicamentos:**<br>
-Operações: Solicita medicamento, Emite Fatura, Realiza Pagamento, Disponibiliza medicamento<br>
-Detalhamento: Gerencia o processo de solicitação, pagamento e disponibilização de medicamentos. Inclui a emissão de faturas para pagamento, pagamento por parte do usuário e disponibilização dos medicamentos após confirmação do pagamento.<br><br>
-
-
-**Serviço de Retirada de Medicamentos:**<br>
-Operações: Retira Medicamento<br>
-Detalhamento: Este serviço permite que os pacientes retirem os medicamentos prescritos na farmácia após a disponibilização e reserva feitas pelo farmacêutico.<br><br>
 ## 📌  Serviços candidatos do projeto: Entidade, Tarefa, Utilitários
 
+### Agendamento de Consultas Médicas
+
+### Entidade:<br>
+**Serviço Usuários:**
+
+* Operação de Login/Cadastro
+* Operação de Autenticação de Usuário
+* Operação de Registro de Novo Usuário
+* Operação de Validação de Dados
+* Operação de Redirecionamento (para página principal ou de erro)<br>
+
+
+**Serviço Agenda:**
+
+* Operação de Acesso à Página de Gerenciamento de Agenda
+* Operação de Adicionar Novo Horário de Consulta
+* Operação de Inserção de Informações da Consulta
+* Operação de Validação de Informações
+* Operação de Disponibilização do Novo Horário na Agenda
+* Operação de Exibição de Mensagem de Erro (para validação)<br>
+
+
+**Serviço Consultas:**
+
+* Operação de Acesso à Página de Agendamento de Consultas
+* Operação de Seleção de Médico e Horário Disponível
+* Operação de Confirmação da Marcação da Consulta
+* Operação de Verificação de Disponibilidade do Horário
+* Operação de Marcação da Consulta e Envio de Confirmação
+* Operação de Exibição de Mensagem de Indisponibilidade<br>
+
+### Tarefa e Utilitários
+
+**Serviço Gestão de Pagamentos:**
+
+* Operação de Acesso à Página de Pagamentos
+* Operação de Visualização de Pagamentos Pendentes
+* Operação de Visualização do Valor e Seleção de Opção de Pagamento
+* Operação de Redirecionamento para a Página de Pagamento
+* Operação de Processamento do Pagamento e Confirmação da Transação
+* Operação de Atualização do Status do Pagamento para "Pago"<br>
+
+
+**Serviço Prescrição e Gestão de Medicamentos:**
+
+* Operação de Decisão do Medicamento Prescrito
+* Operação de Acesso ao Sistema de Gerenciamento de Estoque
+* Operação de Verificação e Atualização da Lista de Medicamentos Disponíveis
+
 ## 📌 Análise de gaps 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/gvendra/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/gvendra/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Serviço Candidato | Operação Candidata | Cenários de Reuso
+-- | -- | --
+Usuários | Operação de Login/Cadastro | Operação   realizada por um serviço
+Usuários | Operação de   Autenticação de Usuário | Operação realizada por um serviço
+Usuários | Operação de Registro de Novo Usuário | Operação   realizada por um serviço
+Usuários | Operação de   Validação de Dados | Operação realizada por um serviço
+Usuários | Operação de Redirecionamento (para página   principal ou de erro) | Operação   realizada por um serviço
+Agenda | Operação de Acesso à   Página de Gerenciamento de Agenda | Operação   realizada por um serviço
+Agenda | Operação de Adicionar Novo Horário de   Consulta | Operação   realizada por um serviço
+Agenda | Operação de Inserção   de Informações da Consulta | Operação realizada por um serviço
+Agenda | Operação de Validação de Informações | Operação   realizada por um serviço
+Agenda | Operação de   Disponibilização do Novo Horário na Agenda | Operação realizada por um serviço
+Agenda | Operação de Exibição de Mensagem de Erro   (para validação) | Operação   realizada por um serviço
+Consultas | Operação de Acesso à   Página de Agendamento de Consultas | Operação realizada por um serviço
+Consultas | Operação de Seleção de Médico e Horário   Disponível | Operação   realizada parcialmente por um serviço
+Consultas | Operação de   Confirmação da Marcação da Consulta | Operação realizada por um serviço
+Consultas | Operação de Verificação de Disponibilidade   do Horário | Operação   realizada parcialmente por um serviço
+Consultas | Operação de Marcação   da Consulta e Envio de Confirmação | Operação realizada por um serviço
+Consultas | Operação de   Exibição de Mensagem de Indisponibilidade | Operação   realizada parcialmente por um serviço
+
+
+
+</body>
+
+</html>
