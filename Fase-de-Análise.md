@@ -153,6 +153,7 @@ O farmacêutico verifica a lista de medicamentos disponíveis no estoque e reali
 * Operação de Validação de Dados
 * Operação de Redirecionamento (para página principal ou de erro)<br>
 
+### Tarefa
 
 **Serviço Agenda:**
 
@@ -172,8 +173,6 @@ O farmacêutico verifica a lista de medicamentos disponíveis no estoque e reali
 * Operação de Verificação de Disponibilidade do Horário
 * Operação de Marcação da Consulta e Envio de Confirmação
 * Operação de Exibição de Mensagem de Indisponibilidade<br>
-
-### Tarefa e Utilitários
 
 **Serviço Gestão de Pagamentos:**
 
