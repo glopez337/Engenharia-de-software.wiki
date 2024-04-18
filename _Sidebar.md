@@ -4,7 +4,6 @@
 ## 🖼️ Conteúdo de Modelo
 > 📌 [**As Is & To Be**](https://github.com/glopez337/Engenharia-de-software/wiki/MODELAGEM:-AS-IS-&-TO-BE)<br>
 > 📌 [**Casos de Uso**](https://github.com/glopez337/Engenharia-de-software/wiki/Casos-de-Uso)<br>
-> 📌 [**Especificações**](https://github.com/glopez337/Engenharia-de-software/wiki/Especifica%C3%A7%C3%A3o-caso-de-uso)<br>
 > 📌 [**Requisitos não Funcionais**](https://github.com/glopez337/Engenharia-de-software/wiki/Requisitos-n%C3%A3o-Funcionais)<br>
 > 📌 [**Fase de Análise**](https://github.com/glopez337/Engenharia-de-software/wiki/Fase-de-An%C3%A1lise)<br>
 
