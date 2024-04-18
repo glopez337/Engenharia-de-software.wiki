@@ -143,7 +143,6 @@ O farmacêutico verifica a lista de medicamentos disponíveis no estoque e reali
 
 ## 📌  Serviços candidatos do projeto: Entidade, Tarefa, Utilitários
 
-### Agendamento de Consultas Médicas
 
 ### Entidade:<br>
 **Serviço Usuários:**
