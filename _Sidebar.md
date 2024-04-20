@@ -12,6 +12,7 @@
 > ✏️ [**Análise de Projeto**](https://github.com/glopez337/Engenharia-de-software/wiki/analise) <br>
 > ✏️ [**Estimativas**](https://github.com/glopez337/Engenharia-de-software/wiki/Estimativas)<br>
 > ✏️ [**Análise de Riscos**](https://github.com/glopez337/Engenharia-de-software/wiki/An%C3%A1lise-de-Riscos)<br>
+> ✏️ [**Plano de Projeto**](https://github.com/glopez337/Engenharia-de-software/wiki/Plano-de-Projeto)<br>
 
 ## 🗂️ Documentos
 > 📄 [**Canvas**](https://github.com/glopez337/Engenharia-de-software/wiki/Canvas)<br>
