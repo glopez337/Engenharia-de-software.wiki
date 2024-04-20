@@ -1,7 +1,7 @@
 ## Área de domínio - Contexto
 Área de domínio do projeto: Saúde <br><br>
 
-No Brasil há grande espaço para melhora na área da saúde. A atuação em demandas nesse ramo é essencial para garantir acesso igualitário a serviços médicos, prevenção de doenças e promoção da saúde pública. Isso envolve investimentos em programas de prevenção, campanhas de vacinação, pesquisa médica. Além disso, é fundamental fortalecer o SUS para garantir atendimento de qualidade a todos os cidadãos.
+No Brasil há grande espaço para melhora na área da saúde. A atuação em demandas nesse ramo é essencial para garantir acesso igualitário a serviços médicos e prevenção de doenças. 
 <br><br>
 ## Pesquisa de reúso
 
@@ -12,7 +12,6 @@ Para mais detalhes, sobre sua metodologia e princípios: [dr.consulta - Quem Som
 
 ### Nível de Componentes<br>
 * Bancos de Dados de Convênios/Parceiros: acesso à receitas e prescrições médicas
-* Integração com Serviços Externos: integração com as informações de agendamento do cliente.
 * Integração com o sistema EHR (Electronic Health Records), para obtenção de registros digitais de um paciente, como histórico médico, consultas e resultados.
 
 
