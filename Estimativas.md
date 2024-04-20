@@ -8,4 +8,4 @@ Levando em consideração os casos de uso do seu projeto:
 
 4. Publique as estimativas na wiki do git e publique o link.
 
-![](https://github.com/glopez337/Engenharia-de-software/blob/main/canvas/Estimativa.png)
+![](https://raw.githubusercontent.com/glopez337/Engenharia-de-software/main/diagramas/estimativa.png)
