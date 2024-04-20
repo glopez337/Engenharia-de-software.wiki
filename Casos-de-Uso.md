@@ -1,4 +1,4 @@
-# CASO DE USO
+# Diagrama de Casos de Uso
 
 ![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/Caso_de_usos_Medicamentos_V2.png)
 
