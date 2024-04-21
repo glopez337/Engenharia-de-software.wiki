@@ -73,7 +73,8 @@
 > * Validar informações do usuário
 
 ## 📌 Análise de gaps 
-
+De forma geral, o grupo enxerga que os serviços em sua maioria serão feitos do zero. Por outro lado, nota-se que é possível a adaptação/reuso de serviços voltados à gestão e controle de pagamento. Em um contexto onde já existem soluções robustas que cuidam do âmbito financeiro, consideramos esses tópicos como parcialmente realizados por um serviço.<br><br>
+Referência - [PagBank Developer portal](https://dev.pagbank.uol.com.br/docs/apis-pagbank)<br><br>
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
