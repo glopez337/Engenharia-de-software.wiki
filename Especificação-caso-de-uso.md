@@ -141,8 +141,10 @@
         <li>O paciente visualiza pagamentos pendentes</li>
         <li>O paciente visualiza o valor e seleciona a opção de pagamento.</li>
         <li>O sistema redireciona o paciente para a página de pagamento</li>
+        <li>O sistema gera fatura </li>
         <li>O sistema solicita dados de pagamento do paciente</li>
         <li>O sistema processa o pagamento </li>
+        <li>O sistema gera comprovante de pagamento</li>
         <li>O sistema atualiza o status para pago.</li>
       </ol>
     </td>
