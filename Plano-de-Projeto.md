@@ -13,4 +13,6 @@
 
 ![image](https://github.com/glopez337/Engenharia-de-software/assets/84277434/1874a754-e5ee-4566-a69d-c2db7d39216e)
 
-#  Kanban
+#  Kanban - [Trello MedCheck](https://trello.com/b/yydB40qE/medcheck)
+
+![image](https://github.com/glopez337/Engenharia-de-software/assets/84277434/08a879b2-4fcc-4f3f-9f92-2d9997d7221c)
