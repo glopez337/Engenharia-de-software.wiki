@@ -3,7 +3,7 @@
 
 
 # TO BE 
-![](https://github.com/glopez337/Engenharia-de-software/blob/main/diagramas/to_be_medicamento.drawio.png)
+![](https://raw.githubusercontent.com/glopez337/Engenharia-de-software/main/diagramas/to_be_v2.png)
 
 
 ## Tarefas 
