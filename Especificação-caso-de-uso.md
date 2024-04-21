@@ -169,11 +169,11 @@
   </tr>
   <tr>
     <td>Pré-condições</td>
-    <td></td>
+    <td>Pedido já solicitado e pagamento aprovado</td>
   </tr>
   <tr>
     <td>Pós-condição</td>
-    <td>O farmacêutico separa as demandas solicitadas via receita, além de validar e atualiza a lista de medicamentos disponíveis no estoque.</td>
+    <td>O farmacêutico separa as demandas solicitadas via receita.</td>
   </tr>
   <tr>
     <td>Fluxo principal</td>
@@ -183,6 +183,7 @@
         <li>O Farmacêutico visualiza os registros/receitas solicitados.</li>
         <li>O Farmacêutico separa os medicamentos conforme prescrição</li>
         <li>O Farmacêutico verifica e atualiza a lista de medicamentos disponíveis, conforme necessidade.</li>
+        <li>Sistema processa informações inseridas pelo farmacêutico, referente a disponibilidade de produtos</li>
       </ol>
     </td>
   </tr>
