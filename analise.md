@@ -2,7 +2,6 @@
 ## FINANCEIRA
 ### Financeira - Gastos
 * Desenvolvimento e manutenção do software (especificação, prototipagem, testes) 
-* Integração com agendamento de consultas
 * Integração com farmácias
 * Integração com o SUS
 ### Financeira - Receita
@@ -10,8 +9,8 @@
 * Licenças e Planos
 
 ## ACEITABILIDADE
-* Usuários Finais (Cliente, farmacêutico, médico)
-* Parceiros Comerciais (Convênio, clínica)
+* Usuários Finais (Cliente, farmacêutico)
+* Parceiros Comerciais (farmácia)
 
 ## RISCOS
 
