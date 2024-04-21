@@ -5,4 +5,11 @@ Determinar o Orçamento do Projeto, levando en consideração os cálculos do PU
 Elaborar o quadro Kanban com as tarefas para implementar a primeira sprint. (Usar o Trello ou ferramenta adequada para elaborar Quadro Kanban)
 
 ##  Cronograma Orçamento
-![image](https://github.com/glopez337/Engenharia-de-software/assets/104178669/8904f5d2-3eaf-430f-916a-bf7319d6cdb7)
+* Data de início: 09/03/24<br>
+* Ferramenta: Project Libre<br>
+* Cálculos de custo baseados no valor/hora de R$70,00 de cada integrante da equipe de desenvolvimento<br>
+* Valor/hora da equipe: R$70,00 X 4 integrantes = R$280,00/hora<br>
+<img width="830" alt="image" src="https://github.com/glopez337/Engenharia-de-software/assets/84277434/9954cd6c-326f-40e9-9076-5cfd0478c8a6">
+<img width="586" alt="image" src="https://github.com/glopez337/Engenharia-de-software/assets/84277434/b7391273-4c08-44de-80aa-aed841dbf8c3">
+<br><br><br>
+Comparando resultados considerando [Cálculos por PUC](https://github.com/glopez337/Engenharia-de-software/wiki/Estimativas)
