@@ -1,11 +1,14 @@
-Levando em consideração os casos de uso do seu projeto:
+Levando em consideração os casos de uso do projeto, fizemos:
 
-1. Estime os PNAs, analisando para cada caso de uso: tipo de interação, regras de negócio, entidades e tipo de manipulação.
+* Estimativa dos PNAs, analisando para cada caso de uso: tipo de interação, regras de negócio, entidades e tipo de manipulação.
+* Cálculo do valor dos PUCs usando DA=23
+* Cálculo do esforço, prazo e custo do projeto levando em consideração: 4 integrantes, R$70,00/hora, jornada de trabalho de 8 horas e 20horas/PUC.
 
-2. Calcule o valos dos PUCs usando o valor do DA=23
 
-3. Calcule o esforço, prazo e custo do projeto levando em consideração: tamanho da equipe, valor hora de trabalho = $70,00, jornada de trabalho de 8 horas e uma estimativa de 20horas por PUC.
+![](https://raw.githubusercontent.com/glopez337/Engenharia-de-software/main/estimativa.png)<br><br>
 
-4. Publique as estimativas na wiki do git e publique o link.
+Após as análises, concluímos:<br>
+* Esforço: 473h
+* Prazo: 15 dias
+* Custo: R$ 33.094,44
 
-![](https://raw.githubusercontent.com/glopez337/Engenharia-de-software/main/diagramas/estimativa.png)
