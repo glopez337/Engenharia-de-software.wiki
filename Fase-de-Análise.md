@@ -80,6 +80,7 @@
 ## 📌 Análise de gaps 
 De forma geral, o grupo enxerga que os serviços em sua maioria serão feitos do zero. Por outro lado, nota-se que é possível a adaptação/reuso de serviços voltados à gestão e controle de pagamento. Em um contexto onde já existem soluções robustas que cuidam do âmbito financeiro, consideramos esses tópicos como parcialmente realizados por um serviço.<br><br>
 Referência - [PagBank Developer portal](https://dev.pagbank.uol.com.br/docs/apis-pagbank)<br><br>
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -90,10 +91,58 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 <link id=Main-File rel=Main-File
-href="file:///C:/Users/ESTEVJU/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+href="file:///C:/Users/UNIFJE~1/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
-href="file:///C:/Users/ESTEVJU/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
+href="file:///C:/Users/UNIFJE~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-weight:700;}
+.xl64
+	{color:#1F2328;
+	font-size:12.0pt;
+	font-family:"Segoe UI", sans-serif;
+	mso-font-charset:0;
+	text-align:left;
+	vertical-align:middle;
+	white-space:normal;
+	padding-left:9px;
+	mso-char-indent-count:1;}
+-->
+</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
@@ -101,21 +150,24 @@ href="file:///C:/Users/ESTEVJU/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.
 
 Serviço   Candidato | Operação Candidata | Cenários de Reuso
 -- | -- | --
-Usuário | Cadastrar/inserir usuário | Operação   não existente
-Medicamento | Atualizar informações de disponibilidade de produtos | Operação   não existente
-Medicamento | Validar estoque de medicamentos | Operação não existente
-Medicamento | Validar descrição geral do medicamento | Operação não existente
-Validar   Prescrição | Validar receita | Operação não existente
-Reserva | Reservar medicamento | Operação não existente
-Pagamento | Gerar comprovante | Operação realizada parcialmente por um serviço
-Pagamento | Processar pagamento | Operação realizada parcialmente por um serviço
-Pagamento | Gerar fatura | Operação realizada parcialmente por um serviço
-Autenticação | Garantir acesso do usuário à aplicação | Operação não existente
-Autenticação | Validar informações do usuário | Operação não existente
+Serviço   Paciente | Obter Paciente pelo Nome | Operação não existente
+Serviço   Paciente | Inserir Paciente | Operação não existente
+Serviço   Farmacêutico | Inserir Farmacêutico | Operação não existente
+Serviço   Medicamento | Inserir Medicamento | Operação não existente
+Serviço   Medicamento | Deletar Medicamento | Operação não existente
+Serviço   Receita | Inserir Receita | Operação não existente
+Serviço   Gerar Pedido | Adicionar medicamento ao pedido | Operação não existente
+Serviço   Gerar Pedido | Adicionar receita ao pedido | Operação não existente
+Serviço   Gerar Pedido | Gerar pedido | Operação não existente
+Serviço   Fazer Pagamento | Gerar fatura | Operação realizada parcialmente por um serviço
+Serviço   Fazer Pagamento | Processar pagamento | Operação realizada parcialmente por um serviço
+Serviço   Fazer Pagamento | Gerar comprovante | Operação realizada parcialmente por um serviço
+Serviço   Validar informação | Validar informações do usuário | Operação não existente
 
 
 
 </body>
 
 </html>
+
 
