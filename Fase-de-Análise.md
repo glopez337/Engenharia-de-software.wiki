@@ -44,32 +44,35 @@
 
 
 ### 👤 Entidade:<br>
-> **<<Serviço Usuário>>**
-> * Cadastrar/inserir usuário
+> **<<Serviço Paciente>>**
+> * Obter Paciente pelo Nome
+> * Inserir Paciente
+
+> **<<Serviço Farmacêutico>>**
+> * Inserir Farmacêutico
 
 > **<<Serviço Medicamento>>**
-> * Atualizar informações de disponibilidade de produtos
-> * Validar estoque de medicamentos
-> * Validar descrição geral do medicamento
+> * Inserir Medicamento
+> * Deletar Medicamento
 
+> **<<Serviço Receita>>**
+> * Inserir Receita
 
 ### 📝 Tarefa
 
-> **<<Serviço Validar Prescrição>>**
-> * Validar receita
+> **<<Serviço Gerar Pedido>>**
+>* Adicionar medicamento ao pedido
+>* Adicionar receita ao pedido
+>* Gerar pedido
 
-> **<<Serviço Reserva>>**
-> * Reservar medicamento
-
-> **<<Serviço Pagamento>>**
-> * Gerar comprovante
-> * Processar pagamento
+> **<<Serviço Fazer Pagamento>>**
 > * Gerar fatura
+> * Processar pagamento
+> * Gerar comprovante
 
 
 ### ⚙ Utilitário
-> **<<Serviço Autenticação>>**
-> * Garantir acesso do usuário à aplicação
+> **<<Serviço Validar informação>>**
 > * Validar informações do usuário
 
 ## 📌 Análise de gaps 
