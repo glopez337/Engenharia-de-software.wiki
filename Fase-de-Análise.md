@@ -28,17 +28,19 @@
 
 ## 📌  Operações candidatas a serviço do projeto
 
-* Cadastrar Usuário
-* Garantir acesso do usuário à aplicação
-* Validar informações do usuário
-* Validar estoque de medicamentos
-* Validar descrição geral do medicamento
-* Validar receita
-* Reservar medicamento
-* Atualizar informações de disponibilidade de produtos
-* Gerar comprovante
-* Processar pagamento
+* Obter Paciente pelo Nome
+* Inserir Paciente
+* Inserir Farmacêutico
+* Inserir Medicamento
+* Deletar Medicamento
+* Inserir Receita
+* Adicionar medicamento ao pedido
+* Adicionar receita ao pedido
+* Gerar pedido
 * Gerar fatura
+* Processar pagamento
+* Gerar comprovante
+* Validar informações do usuário
 
 ## 📌  Serviços candidatos do projeto: Entidade, Tarefa, Utilitários
 
