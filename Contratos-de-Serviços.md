@@ -83,11 +83,6 @@ Interface
 >> * Input: NomeFarmacêutico: String
 >> * Output: Pedido: DadosPedido
 
-> **Interface Fazer Pagamento**
-> * Gerar fatura
-> * Processar pagamento
-> * Gerar comprovante
-
 
 > **Interface Validar informação**
 > * Validar informações do usuário
