@@ -1,6 +1,6 @@
 
 ## 📍[Políticas e SLA's](https://github.com/glopez337/Engenharia-de-software/wiki/SLA)
-## 📍[Diagramas UML](linklink)
+## 📍[Diagramas UML](https://github.com/glopez337/Engenharia-de-software/wiki/UML)
 
 
 # Esquemas de mensagens e interfaces do serviços
