@@ -1,5 +1,5 @@
 
-## 📍[Políticas e SLA's](linklink)
+## 📍[Políticas e SLA's](https://github.com/glopez337/Engenharia-de-software/wiki/SLA)
 ## 📍[Diagramas UML](linklink)
 
 
