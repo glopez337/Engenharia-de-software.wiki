@@ -1,8 +1,8 @@
 # Requisitos não Funcionais
 
 ### 1.Segurança 🔒 
-> * As informações dos pacientes, como detalhes/laudos médicos e pessoais, devem ser criptografadas durante a transmissão e armazenadas de forma segura no banco de dados. 
-> * As credenciais de login dos usuários devem ser protegidas contra ataques e outras formas de tentativas de acesso não autorizado. Assim, garante-se a integridade dos dados.
+
+> * As credenciais de login dos usuários devem ser protegidas contra ataques e outras formas de tentativas de acesso não autorizado. Assim, garante-se a integridade dos dados. Os processos de leitura de receitas também precisam estar protegidos contra fraudes de documentos.
 
 ### 2.Desempenho 🐎
 > * Escalabilidade no consumo, garantindo eficiência para lidar com alto número de consultas/acessos. 
@@ -18,8 +18,7 @@
 
 ### 5.Manutenção 🏗
 > * Processo de atualização que não interrompa significativamente o funcionamento do sistema. 
-> * Backup e restauração de dados de forma rápida e eficiente para evitar perda de informações críticas.  
-> * Possibilidade de adicionar novos médicos e clínicas ao sistema conforme necessário, sem impacto no tempo de resposta.
+> * Backup e restauração de dados de forma rápida e eficiente para evitar perda de informações críticas.  .
 
 ### 6.Interoperabilidade 🚫
 > * Integração com APIs de pagamento, para garantir cobertura em todo o processo de pagamento do pedido
