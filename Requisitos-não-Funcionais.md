@@ -22,4 +22,4 @@
 > * Possibilidade de adicionar novos médicos e clínicas ao sistema conforme necessário, sem impacto no tempo de resposta.
 
 ### 6.Interoperabilidade 🚫
-> * Integração com o sistema EHR (Electronic Health Records), para obtenção de registros digitais de um paciente, como histórico médico, consultas e resultados.
+> * Integração com APIs de pagamento, para garantir cobertura em todo o processo de pagamento do pedido
