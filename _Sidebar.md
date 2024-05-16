@@ -6,7 +6,9 @@
 > 📌 [**Casos de Uso**](https://github.com/glopez337/Engenharia-de-software/wiki/Casos-de-Uso)<br>
 > 📌 [**Requisitos não Funcionais**](https://github.com/glopez337/Engenharia-de-software/wiki/Requisitos-n%C3%A3o-Funcionais)<br>
 > 📌 [**Fase de Análise**](https://github.com/glopez337/Engenharia-de-software/wiki/Fase-de-An%C3%A1lise)<br>
-> 📌 [**Fase Design**](https://github.com/glopez337/Engenharia-de-software/wiki/Contratos-de-Servi%C3%A7os)
+> 📌 [**Fase Design**](https://github.com/glopez337/Engenharia-de-software/wiki/Contratos-de-Servi%C3%A7os)<br>
+> 📌 [**Fase Gerenciamento**](https://github.com/glopez337/Engenharia-de-software/wiki/Fase-de-Gerenciamento)
+
 
 ## 🎯Gestão de Projeto
 > ✏️ [**Área de Domínio**](https://github.com/glopez337/Engenharia-de-software/wiki/%C3%81rea-de-Dom%C3%ADnio)<br>
