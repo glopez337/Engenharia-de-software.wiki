@@ -37,7 +37,8 @@
 ## <<Serviço Fazer Pagamento>>
 ### Políticas
 1. Segurança, garantindo a consistência e proteção da informação.<br>
-2. Interoperabilidade com as APIs de pagamento, garantindo fluidez e segurança no processo.
+
 ### SLA
 1. Desempenho que garanta um tempo de resposta menor que 500ms<br> 
 2. Disponibilidade de 99.5% , com 0.5% voltados para manutenções críticas de funcionamento.
+3. Interoperabilidade com as APIs de pagamento.
