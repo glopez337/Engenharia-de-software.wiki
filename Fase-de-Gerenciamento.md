@@ -3,7 +3,7 @@
 ***
 
 
-**Recapitulando**<br>
+## **Políticas e SLA do Serviço**<br>
 * Políticas
 > Segurança, garantindo efetividade e coerência nos acessos (apenas usuários autenticados e autorizados podem ter acesso ao serviço)
 * SLA
